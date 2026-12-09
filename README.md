@@ -13,4 +13,5 @@
 
 <img width="1170" height="775" alt="IMG_0918" src="https://github.com/user-attachments/assets/d4f94be8-126a-4f06-8cb4-334b9d2f1e3d" />
 
-  
+
+<p align="center"> katies life btw
