@@ -1,6 +1,6 @@
 <p align="center"> <img width="540" height="400" alt="B5DD8765-96FD-4BEA-A673-02DFC4B82B76" src="https://github.com/user-attachments/assets/dfac3f33-0a38-492e-bf8f-bb82ae0bb1aa" />
 
-<p align="center"> #BLUNTBARBIE 💝 
+<p align="center">#BLUNTBARBIE 💝 
 
 <br>
 <p align="center"> <img width="482" src="https://github.com/user-attachments/assets/fd640f52-6e01-41b1-bcb0-1456dc89eb0e" />
