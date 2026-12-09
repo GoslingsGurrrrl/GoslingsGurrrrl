@@ -11,11 +11,6 @@
 <p align="center"> ㅤㅤ𝘄-2𝗶  .  𝗶𝗻𝘁-freely  
 
 
-<p align="center"><img width="825" height="263" alt="IMG_0953" src="https://github.com/user-attachments/assets/f787817d-c645-4698-92b3-2f706ec256da" />
+<img width="1170" height="775" alt="IMG_0918" src="https://github.com/user-attachments/assets/d4f94be8-126a-4f06-8cb4-334b9d2f1e3d" />
 
   
- <table>
-    <tr>
-      <trd></trd>
-<p align="center"> 𝒟ni
-ㅤ             ㅤ ❤︎ ㅤ 𝅄 ㅤ 
